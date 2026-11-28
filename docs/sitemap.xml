@@ -1,55 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://anabellanilom.github.io/teaching.en.html</loc>
+    <loc>/en/teaching.html</loc>
     <lastmod>2026-11-28T13:26:19.699Z</lastmod>
   </url>
   <url>
-    <loc>https://anabellanilom.github.io/research.en.html</loc>
+    <loc>/en/research.html</loc>
     <lastmod>2026-11-28T13:26:19.642Z</lastmod>
   </url>
   <url>
-    <loc>https://anabellanilom.github.io/more.html</loc>
-    <lastmod>2026-11-28T13:26:19.608Z</lastmod>
+    <loc>/en/index.html</loc>
+    <lastmod>2026-11-28T13:26:19.580Z</lastmod>
   </url>
   <url>
-    <loc>https://anabellanilom.github.io/en-index.html</loc>
-    <lastmod>2026-11-28T13:26:19.292Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anabellanilom.github.io/datavisualization.en.html</loc>
+    <loc>/en/datavisualization.html</loc>
     <lastmod>2026-11-28T13:26:17.857Z</lastmod>
   </url>
   <url>
-    <loc>https://anabellanilom.github.io/research.html</loc>
-    <lastmod>2026-11-28T13:26:19.657Z</lastmod>
+    <loc>/en/publications.html</loc>
+    <lastmod>2026-11-28T13:26:19.617Z</lastmod>
   </url>
   <url>
-    <loc>https://anabellanilom.github.io/index.html</loc>
-    <lastmod>2026-11-28T13:26:19.598Z</lastmod>
-  </url>
-  <url>
-    <loc>https://anabellanilom.github.io/publications.html</loc>
-    <lastmod>2026-11-28T13:26:19.632Z</lastmod>
+    <loc>/en/talks.html</loc>
+    <lastmod>2026-11-28T13:26:19.686Z</lastmod>
   </url>
   <url>
     <loc>https://anabellanilom.github.io/teaching.html</loc>
     <lastmod>2026-11-28T13:26:19.714Z</lastmod>
   </url>
   <url>
+    <loc>https://anabellanilom.github.io/publications.html</loc>
+    <lastmod>2026-11-28T13:26:19.632Z</lastmod>
+  </url>
+  <url>
+    <loc>https://anabellanilom.github.io/index.html</loc>
+    <lastmod>2026-11-28T13:26:19.598Z</lastmod>
+  </url>
+  <url>
     <loc>https://anabellanilom.github.io/datavisualization.html</loc>
     <lastmod>2026-11-28T13:26:17.868Z</lastmod>
   </url>
   <url>
-    <loc>https://anabellanilom.github.io/index.en.html</loc>
-    <lastmod>2026-11-28T13:26:19.580Z</lastmod>
+    <loc>https://anabellanilom.github.io/en-index.html</loc>
+    <lastmod>2026-11-28T13:26:19.292Z</lastmod>
   </url>
   <url>
-    <loc>https://anabellanilom.github.io/publications.en.html</loc>
-    <lastmod>2026-11-28T13:26:19.617Z</lastmod>
+    <loc>https://anabellanilom.github.io/more.html</loc>
+    <lastmod>2026-11-28T13:26:19.608Z</lastmod>
   </url>
   <url>
-    <loc>https://anabellanilom.github.io/talks.en.html</loc>
-    <lastmod>2026-11-28T13:26:19.686Z</lastmod>
+    <loc>https://anabellanilom.github.io/research.html</loc>
+    <lastmod>2026-11-28T13:26:19.657Z</lastmod>
   </url>
 </urlset>
