@@ -25,15 +25,14 @@ foto <- image_read(original) |>
   image_crop(recorte) |>
   image_scale(paste0(lado, "x", lado, "!"))
 
-# Máscara circular: blanco = se ve, negro = transparente
-mascara <- image_blank(lado, lado, "black") |>
+# Máscara circular: círculo opaco sobre fondo transparente
+mascara <- image_blank(lado, lado, "transparent") |>
   image_draw()
 symbols(lado / 2, lado / 2, circles = lado / 2 - 0.5,
-        bg = "white", fg = "white", inches = FALSE, add = TRUE)
+        bg = "black", fg = NA, inches = FALSE, add = TRUE)
 dev.off()
 
-circulo <- image_composite(foto, mascara, operator = "copyopacity") |>
-  image_background("none", flatten = FALSE)
+circulo <- image_composite(foto, mascara, operator = "copyopacity")
 
 image_write(circulo, salida, format = "png")
 
