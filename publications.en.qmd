@@ -6,6 +6,9 @@ editor: visual
 
 ## Peer-reviewed articles and research notes
 
+**Molina, A., Rodríguez, C. G., & Bellocq, F. (2026).** “Why not Cristina, but Chinchilla and Bachelet? The road to ministerial parity in Argentina, Costa Rica, and Chile (1990–2011).” *Revista Electrónica del Instituto de Investigaciones Ambrosio L. Gioja, 37*, 134–172.\
+[(Article link)](http://revistas.derecho.uba.ar/index.php/revista-gioja/es/article/view/3248) · [(DOI)](https://doi.org/10.62169/rg.37.3248)
+
 **Camerlo, M., Clerici, P., & Molina, A. (2024).** “Party powers and ministerial recruitment: The Argentine case.” *Colombia Internacional, 120.*\
 [(Article link)](https://doi.org/10.7440/colombiaint120.2024.02)
 
