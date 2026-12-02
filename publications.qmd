@@ -10,6 +10,18 @@ editor: source
 <div class="pub-list">
 
   <div class="pub-card">
+    <div class="pub-year">2026</div>
+    <div class="pub-content">
+      <div class="pub-title">¿Por qué Cristina no, y Chinchilla y Bachelet sí? El camino hacia la paridad ministerial en Argentina, Costa Rica y Chile (1990–2011)</div>
+      <div class="pub-meta">Molina, A., Rodríguez, C. G., &amp; Bellocq, F. (2026). <span class="journal">Revista Electrónica del Instituto de Investigaciones Ambrosio L. Gioja, 37, 134–172.</span></div>
+      <div class="pub-links">
+        <a href="http://revistas.derecho.uba.ar/index.php/revista-gioja/es/article/view/3248" target="_blank">Ver artículo →</a>
+        <a href="https://doi.org/10.62169/rg.37.3248" target="_blank">DOI →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-card">
     <div class="pub-year">2024</div>
     <div class="pub-content">
       <div class="pub-title">Poderes partidarios y reclutamiento ministerial: El caso argentino</div>
